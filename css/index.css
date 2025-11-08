@@ -1,0 +1,278 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Varela+Round&display=swap");
+
+body {
+  background-color: antiquewhite;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  font-family: "Ubuntu", sans-serif;
+  display: flex;
+  list-style-type: none;
+  height: 60px;
+  background-color: black;
+  color: white;
+  align-items: center;
+  padding: 0 18px;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+}
+
+nav .brand {
+  display: flex;
+  align-items: center;
+  font-weight: bolder;
+  font-size: 1.2rem;
+  margin-right: 10px;
+}
+
+nav .brand img {
+  width: 35px;
+  padding: 0 5px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: auto;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin-right: 10px;
+  list-style-type: none;
+}
+.container {
+  height: auto;
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+
+  /* Background Image Fix */
+  background-size: 100% auto; /* Width full, height auto */
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 0.5s ease-in-out; /* Smooth transition */
+
+  /* Font & Colors */
+  color: white;
+  font-family: "Varela Round", sans-serif;
+
+  /* Shadow & Effects */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+
+  /* Transparent Background */
+  background-color: black; /* Fallback color */
+}
+
+.bottom {
+  position: sticky;
+  bottom: 0;
+  height: 80px;
+  background-color: black;
+  text-align: center;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 10px;
+}
+
+#myProgressbar {
+  width: 90vw;
+  cursor: pointer;
+}
+
+.songItem.highlight {
+  background-color: #a8a8a8;
+  border: 2px solid #333;
+}
+
+.songItem {
+  height: auto;
+  width: 50%;
+  display: flex;
+  background-color: white;
+  color: black;
+  margin: 10px 0;
+  text-align: center;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 25px;
+  padding: 8px;
+  flex-wrap: wrap;
+}
+
+.songItem img {
+  height: 40px;
+  margin-right: 10px;
+  border-radius: 50%;
+}
+
+.songName {
+  flex-grow: 1;
+  text-align: left;
+}
+
+.timestamp {
+  margin-right: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.songInfo {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  font-family: "Varela Round", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: calc(100% - 20px);
+}
+
+.songInfo #gif {
+  margin-right: 10px;
+  transition: opacity 0.5s ease-in;
+}
+
+.songInfo #currentSongName {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  font-family: "Varela Round", sans-serif;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 150px;
+  color: white;
+}
+
+.currentSongName {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-family: "Varela Round", sans-serif;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 150px;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  nav {
+    height: 50px;
+    padding: 5px;
+  }
+
+  nav ul {
+    width: auto;
+    justify-content: flex-start;
+  }
+
+  .container {
+    width: 95%;
+    padding: 15px;
+    height: auto;
+  }
+
+  .songItem {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: white;
+    color: black;
+    margin: 12px 0;
+    border-radius: 34px;
+    text-align: center;
+  }
+
+  .songItem img {
+    height: 40px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+  }
+
+  .songName {
+    flex-grow: 1;
+    text-align: center;
+  }
+
+  .timestamp {
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .songInfo {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    font-family: "Varela Round", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    padding: 0px;
+    margin: 0;
+  }
+
+  .songInfo #gif {
+    margin-right: 10px;
+    transition: opacity 0.5s ease-in;
+  }
+
+  .songInfo #currentSongName {
+    position: relative;
+    font-family: "Varela Round", sans-serif;
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 150px;
+    color: white;
+    text-align: right;
+  }
+
+  .bottom {
+    height: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav .brand {
+    font-size: 1rem;
+  }
+
+  .container {
+    background-image: none;
+    width: 100%;
+    padding: 10px;
+  }
+
+  .songItem {
+    padding: 8px;
+  }
+
+  .songInfo {
+    font-size: 12px;
+  }
+
+  .songInfo img {
+    height: 25px;
+  }
+}
