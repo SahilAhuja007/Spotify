@@ -14,55 +14,55 @@ let nextSong = document.getElementById("nextSong");
 let prevSong = document.getElementById("prevSong");
 let container = document.querySelector(".container");
 
-let defaultBackground = "background.jpg"; // Default background image
+let defaultBackground = "../images/background/background.jpg"; // Default background image
 
 let songs = [
   {
     songName: "Tere Naam Se",
-    filePath: "Tere_Naam_Se_Ji.mp3",
-    coverPath: "Cover_Page_1.jpg",
+    filePath: "../songs/Tere_Naam_Se_Ji.mp3",
+    coverPath: "../images/Cover_Page_1.jpg",
     duration: "05:20",
   },
   {
     songName: "Tere Havale",
-    filePath: "Tere_havale.mp3",
-    coverPath: "Tere_havale.jpg",
+    filePath: "../songs/Tere_havale.mp3",
+    coverPath: "../images/songs/Tere_havale.jpg",
     duration: "05:50",
   },
   {
     songName: "Suniya Suniya Rata",
-    filePath: "Suniya_Suniya_Rata.mp3",
-    coverPath: "Suniya_Suniya_Rata.jpg",
+    filePath: "../songs/Suniya_Suniya_Rata.mp3",
+    coverPath: "../images/songs/Suniya_Suniya_Rata.jpg",
     duration: "03:30",
   },
   {
     songName: "Rang Lageya Ishq Da",
-    filePath: "Rang_Lageya.mp3",
-    coverPath: "Rang_Lageya.jpg",
+    filePath: "../songs/Rang_Lageya.mp3",
+    coverPath: "../images/songs/Rang_Lageya.jpg",
     duration: "03:48",
   },
   {
     songName: "Kinna Sona",
-    filePath: "Kinna_Sona.mp3",
-    coverPath: "Kinna_Sona.jpg",
+    filePath: "../songs/Kinna_Sona.mp3",
+    coverPath: "../images/songs/Kinna_Sona.jpg",
     duration: "05:03",
   },
   {
     songName: "Gulabi Sadi",
-    filePath: "Gulabi_Sadi.mp3",
-    coverPath: "Gulabi_Sadi.jpg",
+    filePath: "../songs/Gulabi_Sadi.mp3",
+    coverPath: "../images/songs/Gulabi_Sadi.jpg",
     duration: "03:45",
   },
   {
     songName: "Kabiraa",
-    filePath: "Kabiraa.mp3",
-    coverPath: "Kabiraa.jpg",
+    filePath: "../songs/Kabiraa.mp3",
+    coverPath: "../images/songs/Kabiraa.jpg",
     duration: "03:43",
   },
   {
     songName: "Tu Hai Kahan",
-    filePath: "Tu_hai_kahan.mp3",
-    coverPath: "Tu_hai_kahan.jpg",
+    filePath: "../songs/Tu_hai_kahan.mp3",
+    coverPath: "../images/songs/Tu_hai_kahan.jpg",
     duration: "04:23",
   },
 ];
